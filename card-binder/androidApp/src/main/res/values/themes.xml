@@ -1,9 +1,0 @@
-<resources>
-    <style name="Theme.CardBinder" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/binder_leather</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-    </style>
-    <color name="binder_leather">#FF1B2230</color>
-    <color name="ic_background">#FF1F2A44</color>
-</resources>
